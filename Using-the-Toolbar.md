@@ -17,5 +17,5 @@ _Thank you for using Michael's Mapgen4! (aka. Mapgen4-and-a-half)_
 ---
 ### Render  
 **Save as PNG:** Export a full resolution image of your island!
-**Export 3D:** Will export a .obj (the 3D object itself) and a .png (the 'texture' of the terrain).
+**Export 3D:** Will export a .obj (the 3D object itself) and a .png (the 'texture' of the terrain).  
 <sub>*Also check out the `spin_speed_deg_per_sec` and `obj_export_plate_height` sliders!*</sub>
